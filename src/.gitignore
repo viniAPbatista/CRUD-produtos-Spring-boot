@@ -1,0 +1,68 @@
+# -------------------------
+# Build e dependências
+# -------------------------
+/build/
+/out/
+/.gradle/
+/!gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------
+# Arquivos de pacotes
+# -------------------------
+*.jar
+*.war
+*.ear
+
+# -------------------------
+# Arquivos de log
+# -------------------------
+*.log
+
+# -------------------------
+# Configurações de IDEs
+# -------------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# -------------------------
+# Arquivos de ambiente e credenciais
+# -------------------------
+*.env
+application.properties
+application.yml
+application-local.properties
+application-local.yml
+
+# -------------------------
+# Testes e relatórios
+# -------------------------
+/test-results/
+/reports/
+/surefire-reports/
+
+# -------------------------
+# Sistema operacional
+# -------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# -------------------------
+# Arquivos temporários
+# -------------------------
+*.tmp
+*.swp
